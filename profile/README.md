@@ -23,7 +23,7 @@
   <a href="https://wa.me/+17074043606" title="Chat with FaceOnLive on WhatsApp"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/whatsapp.svg" alt="Chat with FaceOnLive on WhatsApp" width="24" height="24"></a>&ensp;
   <a href="https://t.me/faceonlive" title="FaceOnLive on Telegram: @faceonlive"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/telegram.svg" alt="FaceOnLive on Telegram: @faceonlive" width="24" height="24"></a>
 <br>
-<a href="https://solutions.faceonlive.si/"><img src="./assets/agent-solutions-badge.png" alt="Agent Solutions" width="168" height="23" align="absmiddle"></a>&nbsp;
+<a href="https://solutions.faceonlive.si/"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/agent-solutions-badge.png" alt="Agent Solutions" width="168" height="23" align="absmiddle"></a>&nbsp;
 Self-hosted identity checks for AI agents via MCP and REST.
 </p>
 
