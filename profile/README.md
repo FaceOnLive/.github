@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://faceonlive.com/"><img src="./assets/faceonlive-banner.svg" alt="FaceOnLive" width="760" height="202" align="top"></a>
+  <a href="https://faceonlive.com/"><img src="./assets/faceonlive-banner.svg" alt="FaceOnLive" width="420" height="146" align="top"></a>
 </p>
 
 <div align="center">
@@ -22,6 +22,9 @@
   <a href="https://join.slack.com/t/faceonlive/shared_invite/zt-2drx19c5t-vQsR4TUGPD8oL7i7BXdKZA" title="Join the FaceOnLive Slack community"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/slack.svg" alt="Join the FaceOnLive Slack community" width="24" height="24"></a>&ensp;
   <a href="https://wa.me/+17074043606" title="Chat with FaceOnLive on WhatsApp"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/whatsapp.svg" alt="Chat with FaceOnLive on WhatsApp" width="24" height="24"></a>&ensp;
   <a href="https://t.me/faceonlive" title="FaceOnLive on Telegram: @faceonlive"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/telegram.svg" alt="FaceOnLive on Telegram: @faceonlive" width="24" height="24"></a>
+<br>
+<a href="https://solutions.faceonlive.si/"><img src="./assets/agent-solutions-badge.png" alt="Agent Solutions" width="168" height="23" align="absmiddle"></a>&nbsp;
+Self-hosted identity checks for AI agents via MCP and REST.
 </p>
 
 </div>
