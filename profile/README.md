@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://faceonlive.com/"><img src="./assets/faceonlive-banner.svg" alt="FaceOnLive" width="420" height="146" align="top"></a>
+  <a href="https://faceonlive.com/"><img src="./assets/faceonlive-banner.svg" alt="FaceOnLive" width="288" height="100" align="top"></a>
 </p>
 
 <div align="center">
