@@ -29,6 +29,31 @@ Self-hosted identity checks for AI agents via MCP and REST.
 
 </div>
 
+<div align="center">
+
+### 🤖 _New — IDV-Agent: identity verification as tools, not as a project_
+
+Describe what your app or AI agent needs to verify in plain language. **IDV-Agent** proposes a complete solution, lets you test every engine live, and delivers it to your own **private GitHub repo** — Docker services, generated backend / web / mobile projects, on-device SDKs, an MCP server and per-request licensing. All self-hosted.
+
+<a href="https://github.com/FaceOnLive/IDV-Agent"><img src="https://raw.githubusercontent.com/FaceOnLive/IDV-Agent/main/media/videos/agent-walkthrough.gif" alt="IDV-Agent — describe the need, the solution takes shape live" width="88%" /></a>
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="https://raw.githubusercontent.com/FaceOnLive/IDV-Agent/main/media/videos/face-liveness.gif" alt="Face liveness" width="100%" /><br /><sub>Face liveness — reject photos, screens and masks</sub></td>
+<td width="50%" align="center"><img src="https://raw.githubusercontent.com/FaceOnLive/IDV-Agent/main/media/videos/face-matching.gif" alt="Face matching" width="100%" /><br /><sub>Face matching — 1:1 against the ID portrait</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="https://raw.githubusercontent.com/FaceOnLive/IDV-Agent/main/media/videos/id-document.gif" alt="ID document reading" width="100%" /><br /><sub>ID document reading — OCR, MRZ and fields</sub></td>
+<td width="50%" align="center"><img src="https://raw.githubusercontent.com/FaceOnLive/IDV-Agent/main/media/videos/requests-walkthrough.gif" alt="My requests" width="100%" /><br /><sub>My requests — status, private repo and messaging</sub></td>
+</tr>
+</table>
+
+<a href="https://github.com/FaceOnLive/IDV-Agent"><b>⭐ Explore IDV-Agent →</b></a>&emsp;<a href="https://solutions.faceonlive.si/"><b>Try it live →</b></a>
+
+</div>
+
+---
+
 ### 🔍︎ _Find your SDK_
 
 <p>
