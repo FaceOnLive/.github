@@ -6,7 +6,7 @@
 
 <h2>On-premises identity verification you fully control</h2>
 
-<p>Run face recognition, passive liveness detection, and ID document checks on your servers or your users’ devices.</p>
+<p>Face recognition, passive liveness detection, ID document recognition, deepfake detection and eKYC. Run them on your servers or your users’ devices.</p>
 
 <p>
 <a href="https://solutions.faceonlive.si/docs"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/buttons/docs.svg" alt="Read the docs" width="137" height="28"></a>&nbsp;
@@ -47,6 +47,24 @@ Describe what your app or AI agent needs to verify in plain language. **IDV-Agen
 <a href="https://github.com/FaceOnLive/IDV-Agent"><b>⭐ Explore IDV-Agent →</b></a>&emsp;<a href="https://solutions.faceonlive.si/"><b>Try it live →</b></a>
 
 </div>
+
+---
+
+### 🧭︎ _Start with your use case_
+
+| I want to… | Start here |
+|---|---|
+| **Verify an ID and a selfie (eKYC)** | [ekyc-reference-app](https://github.com/FaceOnLive/ekyc-reference-app) · [ID card & passport SDK](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux) |
+| **Detect face liveness / spoofing** | [Liveness SDK (Linux)](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Linux) · [Android](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Android) · [iOS](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-iOS) · [web demo](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Web) |
+| **Recognize faces (1:1, 1:N)** | [Linux](https://github.com/FaceOnLive/Face-Recognition-SDK-Linux) · [Android](https://github.com/FaceOnLive/Face-Recognition-SDK-Android) · [iOS](https://github.com/FaceOnLive/Face-Recognition-SDK-iOS) · [Flutter](https://github.com/FaceOnLive/Face-Recognition-SDK-Flutter) · [Docker](https://github.com/FaceOnLive/face-recognition-docker) |
+| **Read IDs and passports (OCR, MRZ)** | [ID document SDK](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux) · [mrz-parser](https://github.com/FaceOnLive/mrz-parser) |
+| **Catch fake IDs and deepfakes** | [ID document liveness & forensics](https://github.com/FaceOnLive/ID-Document-Liveness-Detection-SDK-Linux) · [Deepfake detection](https://github.com/FaceOnLive/DeepFake-Detection-SDK-Linux) |
+| **Build attendance or access control** | [face-attendance-system](https://github.com/FaceOnLive/face-attendance-system) · [face-access-control](https://github.com/FaceOnLive/face-access-control) |
+| **Check age** | [age-verification-demo](https://github.com/FaceOnLive/age-verification-demo) |
+| **Call it from my language** | [Python](https://github.com/FaceOnLive/faceonlive-python) · [Node.js](https://github.com/FaceOnLive/faceonlive-node) · [Go, Java, C#, PHP](https://github.com/FaceOnLive/faceonlive-clients) |
+| **Learn and evaluate** | [kyc-guides](https://github.com/FaceOnLive/kyc-guides) · [awesome-id-verification](https://github.com/FaceOnLive/awesome-id-verification) · [liveness-eval-toolkit](https://github.com/FaceOnLive/liveness-eval-toolkit) |
+
+The open-source repos above are MIT-licensed samples and tools that talk to the FaceOnLive Identity Hub API. Prefer not to host anything? See the [hosted API option](https://solutions.faceonlive.si/hosted-api?utm_source=github&utm_medium=org-profile&utm_campaign=profile).
 
 ---
 
